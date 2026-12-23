@@ -6,7 +6,8 @@ Dhatu draws on Greek stone inscriptions, for their single stroke width, circular
 
 *Dhātu* is Sanskrit for a root or an element.
 
-- Version 0.1, first released 17 November 2026
+- Version 0.101, 23 December 2026: commas and periods no longer crowd the tails of g, j, q and Q
+- First released 17 November 2026 as version 0.1
 - 273 characters: Basic Latin, Latin-1 and common accented letters, figures, punctuation, currency and maths symbols
 - Specimen and background: https://whatleymd.ai/font
 
